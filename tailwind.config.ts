@@ -9,8 +9,17 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        background: "#ffffff",
+        surface: "#f8f5f0",
+        primary: "#1a1a1a",
+        secondary: "#6b6b6b",
+        accent: "#e85d26",
+        border: "#e8e2d6",
+      },
+      fontFamily: {
+        syne: ["Plus Jakarta Sans", "sans-serif"],
+        dm: ["Plus Jakarta Sans", "sans-serif"],
+        kannada: ["Noto Sans Kannada", "sans-serif"],
       },
     },
   },
