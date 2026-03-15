@@ -1,7 +1,7 @@
 import SlideLayout from "../components/SlideLayout";
 import BusinessCard from "../components/BusinessCard";
 
-const accent = "#c2506e";
+const accent = "#DA7756";
 const useCases = [
   {
     number: "01",
@@ -52,7 +52,7 @@ export default function Slide09Boutique({
     <SlideLayout currentSlide={current} totalSlides={total}>
       <div
         className="rounded-xl px-8 py-4 mb-8 flex items-center justify-between"
-        style={{ backgroundColor: "#4a1942" }}
+        style={{ backgroundColor: "#191918" }}
       >
         <h2 className="font-syne font-extrabold text-3xl text-white">
           Ladies Boutique

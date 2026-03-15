@@ -9,16 +9,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "#ffffff",
-        surface: "#f8f5f0",
-        primary: "#1a1a1a",
-        secondary: "#6b6b6b",
-        accent: "#e85d26",
-        border: "#e8e2d6",
+        background: "#FAF9F7",
+        surface: "#EDE8E0",
+        primary: "#191918",
+        secondary: "#6B6B65",
+        accent: "#DA7756",
+        border: "#DDD8CE",
       },
       fontFamily: {
-        syne: ["Plus Jakarta Sans", "sans-serif"],
-        dm: ["Plus Jakarta Sans", "sans-serif"],
+        syne: ["Inter", "sans-serif"],
+        dm: ["Inter", "sans-serif"],
         kannada: ["Noto Sans Kannada", "sans-serif"],
       },
     },

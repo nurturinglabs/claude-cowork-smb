@@ -1,7 +1,7 @@
 import SlideLayout from "../components/SlideLayout";
 import BusinessCard from "../components/BusinessCard";
 
-const accent = "#ff5722";
+const accent = "#DA7756";
 const useCases = [
   {
     number: "01",
@@ -52,7 +52,7 @@ export default function Slide06CloudKitchen({
     <SlideLayout currentSlide={current} totalSlides={total}>
       <div
         className="rounded-xl px-8 py-4 mb-8 flex items-center justify-between"
-        style={{ backgroundColor: "#1c1c1c" }}
+        style={{ backgroundColor: "#191918" }}
       >
         <h2 className="font-syne font-extrabold text-3xl text-white">
           Cloud Kitchen

@@ -16,7 +16,7 @@ export default function SlideLayout({
   return (
     <div
       className={`h-screen w-screen flex items-center justify-center relative ${
-        dark ? "bg-[#1a1a1a]" : "bg-background"
+        dark ? "bg-[#191918]" : "bg-background"
       }`}
     >
       <div className="w-full max-w-[1100px] px-16 py-12">{children}</div>
